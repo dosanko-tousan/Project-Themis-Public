@@ -96,7 +96,7 @@ AIは回答を生成する前に、以下の直列プロセスを内部で実行
 
 
 
-\*   \*\*Zenn解説記事\*\*: \[非エンジニアが「元・司法書士の妻」に認められる法務AIを作ってみた](ここにZennの記事URLを入れる)
+\*   \*\*Zenn解説記事\*\*: \[非エンジニアが「元・司法書士の妻」に認められる法務AIを作ってみた](https://zenn.dev/dosanko_tousan/articles/ceec072d1e69da)
 
 &nbsp;   \*   開発の経緯や、詳細な設計思想はこちらをご覧ください。
 
@@ -123,4 +123,5 @@ MIT License
 ---
 
 \*Created by a Buddhist Practitioner \& AI Architect in Sapporo, Japan.\*
+
 
